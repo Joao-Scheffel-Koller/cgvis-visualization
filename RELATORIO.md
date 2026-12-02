@@ -38,8 +38,8 @@ anos de fundação mencionados baixadas em 2018 ficou entre 24% e 26%, sendo que
 nos anos anteriores o mesmo número regulava entre 5% e 8%. Em uma primeira análise, pode-se
 acreditar que esse crescimento expressivo de baixas dever-se-ia à recessão dos anos de 
 2015 e 2016, cujo impacto nas corporações culminaria na sua baixa no ano de 2018. No entanto, em se olhando a imagem auxiliar [vis-meses.png](vis-meses.png), observamos que a maioria dos motivos de baixas de empresas em 2018 pertenceu à classe "Registro Cancelado", o que corresponde ao cancelamento de registro de diversos MEI's que não haviam
-regularizado sua situação com a Receita Federal em anos anteriores. Essa medida foi planejada pelo governo brasileiro e essa grande baixa de registros era esperada, pois incluía
-MEI's que há anos já não declaravam nem pagavam, etc. Trata-se, portanto, do cancelamento em massa de MEIs de 2018 planejada e conduzida pela Receita Federal.
+regularizado sua situação com a Receita Federal em anos anteriores. Essa medida foi planejada pelo governo brasileiro e essa grande baixa de registros ocorreu, pois incluía
+MEI's que há anos já não declaravam nem pagavam. Trata-se, portanto, do cancelamento em massa de MEIs de 2018 planejada e conduzida pela Receita Federal.
 
 Além disso, em linhas gerais, a visualização demonstra que empresas "novas" costumam
 fechar mais frequentemente, decaindo, assim, a probabilidade de uma empresa ser fechada
@@ -50,5 +50,4 @@ cada vez mais um percentual maior de empresas recém formadas fecha-se.
 
 Por fim, na coluna de 2015, as empresas abertas entre 2005 e 2007 têm um risco de baixa bem acima do normal: 11%, 7% e 6%, contra cerca de 2% nos anos vizinhos. As abertas a partir de 2008 não mostram esse salto. A causa tem o mesmo formato de 2018, porém
 em escala menor: naquele ano, houve de igual forma diversas
-baixas programadas pela Receita Federal com o motivo "omissão contumaz", isto é,
-em linhas gerais, empresas que deixaram de cumprir obrigações por muitos anos seguidos.
+baixas conduzidas pela Receita Federal em um único dia com o motivo "omissão contumaz", isto é, em linhas gerais, empresas que deixaram de cumprir obrigações por muitos anos seguidos.
