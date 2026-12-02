@@ -12,43 +12,43 @@
     que contém todo CNPJ que já existiu, seja ativo seja já fechado. Assim, o dataset escolhido para o
     presente trabalho corresponde à publicação de outubro de 2026. Foram utilizados os 10 arquivos .csv que constam nas 10 pastas
     de Estabelecimentos0.zip a Estabelecimentos9.zip os quais registram cada unidade (matriz ou filial) de cada CNPJ. Os números 0 a 9 são pedaços da mesma tabela, com as mesmas colunas.
+    Também foi usado o Motivos.zip, da mesma publicação, que traduz o código do motivo da situação cadastral em texto (por exemplo, 67 = "Registro cancelado").
 
 ## Código-fonte da visualização
 
-> [!IMPORTANT]
->
-> - Indique abaixo onde está, dentro deste repositório, o código-fonte usado para gerar a visualização.
 
-- **Arquivo principal**:
-- **Arquivos complementares (se houver)**: visualizacao.ipynb
+- **Arquivo principal**:[visualizacao.ipynb](visualizacao.ipynb)
 
 ## Imagem da visualização gerada
 
-> [!IMPORTANT]
->
-> - Insira aqui uma imagem da visualização criada por você. Troque `imagem-da-visualizacao.png` pelo caminho correto do arquivo no repositório. 
-> - Se você criou alguma visualização interativa, então descreva aqui como acessá-la. Por exemplo, se for uma página HTML, coloque o link, ou se for uma visualização 3D, descreva como compilar e executar o código. 
-
-<mark>`<preencher abaixo>`</mark>
-
-![Visualização resultante](imagem-da-visualizacao.png)
+![Visualização resultante](vis-risco.png)
+![Visualização auxiliar](vis-meses.png)
 
 ## Descrição da visualização
 
 ### Legenda (*caption*)
 
-> [!IMPORTANT]
->
-> - Escreva um texto curto explicando como interpretar a visualização. Descreva os elementos visuais, eixos, cores, símbolos ou interações relevantes.
-> - Este texto seria a legenda (*caption*) que acompanharia a figura em uma publicação, por exemplo.
-
-<mark>`<preencher>`</mark>
+Heatmap de coortes da taxa anual de baixa das empresas brasileiras, por ano de abertura (eixo y, linhas, 2005 a 2024) e ano do calendário (eixo x, colunas, 2006 a 2025). Cada célula mostra a porcentagem das empresas de uma coorte ainda não baixadas no início do ano que foram baixadas naquele ano; quanto mais escura a cor, maior a taxa. À direita, o número de empresas abertas em cada coorte, em milhares. Dados do CNPJ da Receita Federal (extração de outubro de 2026), só com matrizes e sem órgãos de governo, associações e condomínios.
 
 ### Conclusão demonstrada pela visualização
 
-> [!IMPORTANT]
->
-> - Escreva uma conclusão curta sobre os dados com base na visualização.
-> - Explique qual insight, padrão ou tendência pode ser observado.
+Em especial, a visualização revela que, em 2018, um número excessivo de empresas fundadas
+de 2010 a 2014 ainda não baixadas foram baixadas. Assim, o percentual de empresas com os
+anos de fundação mencionados baixadas em 2018 ficou entre 24% e 26%, sendo que
+nos anos anteriores o mesmo número regulava entre 5% e 8%. Em uma primeira análise, pode-se
+acreditar que esse crescimento expressivo de baixas dever-se-ia à recessão dos anos de 
+2015 e 2016, cujo impacto nas corporações culminaria na sua baixa no ano de 2018. No entanto, em se olhando a imagem auxiliar [vis-meses.png](vis-meses.png), observamos que a maioria dos motivos de baixas de empresas em 2018 pertenceu à classe "Registro Cancelado", o que corresponde ao cancelamento de registro de diversos MEI's que não haviam
+regularizado sua situação com a Receita Federal em anos anteriores. Essa medida foi planejada pelo governo brasileiro e essa grande baixa de registros era esperada, pois incluía
+MEI's que há anos já não declaravam nem pagavam, etc. Trata-se, portanto, do cancelamento em massa de MEIs de 2018 planejada e conduzida pela Receita Federal.
 
-<mark>`<preencher>`</mark>
+Além disso, em linhas gerais, a visualização demonstra que empresas "novas" costumam
+fechar mais frequentemente, decaindo, assim, a probabilidade de uma empresa ser fechada
+à medida que distancia-se do seu ano de abertura. Ademais, desde 2005, o número de 
+companhias abertas cresce. No entanto, percebemos que as células mais próximas
+à diagonal tendem a aumentar de valor com o passar do tempo, o que significa que
+cada vez mais um percentual maior de empresas recém formadas fecha-se.
+
+Por fim, na coluna de 2015, as empresas abertas entre 2005 e 2007 têm um risco de baixa bem acima do normal: 11%, 7% e 6%, contra cerca de 2% nos anos vizinhos. As abertas a partir de 2008 não mostram esse salto. A causa tem o mesmo formato de 2018, porém
+em escala menor: naquele ano, houve de igual forma diversas
+baixas programadas pela Receita Federal com o motivo "omissão contumaz", isto é,
+em linhas gerais, empresas que deixaram de cumprir obrigações por muitos anos seguidos.
